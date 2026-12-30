@@ -70,3 +70,16 @@ The back silkscreen I imported as graphics
 349 something * 0.1225 yielded a result that was pretty close to what I needed
 ![thing old vs new](<assets/Screenshot 2026-10-27 230921.png>)
 I had to reimport a bunch of stuff because OF DAVEN 
+
+## 12 November: Delivery & Unboxing - 0 hours
+They finally came! The past few days were nerve wracking as to when it would arrive. It had been stuck on the solder mask stage (55%) for 3 days, while the previous stages only took about 1 day each. At like 7 October, one day before they shipped out, they sent a preview and I just approved it despite some of the margins being *ugly*, idk. It was done by the next day and shipped out with the fastest, far from cheapest, shipping option, 100% sponsored too!
+Thank you very much [PCBway](https://pcbway.com)!
+
+On the 12th, the PCBs finally came from our PCBWay sponsorship. Of 40, they came packaged together in two sectors of the same 'shrinkwrap' bag.
+They looked pretty cool, but I don't know how to feel about the margin of the exposed solder mask & gold. I felt they could've been expanded more, but of course I was worried about the manufacturing time, so I just went with it and oh well.
+
+![yay! :D](handheld.jpg)
+I really hope that aren't copper crossing the antenna.
+
+## 20 November: Assembly?
+Haven had long passed, but I still have ordered the components. I just need a hotplate, then I can get to assembling some of them!
